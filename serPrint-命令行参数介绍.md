@@ -15,7 +15,7 @@ broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], top
 
 ### 2.1个参数,指定 datatopic
 
-java -jar serPrint.jar data2
+`java -jar serPrint.jar data2`
 
 回显:
 broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], topic = [data2].
@@ -24,7 +24,7 @@ broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], top
 
 ### 4.3个参数, 指定server, 端口, datatopic
 
-java -jar serPrint.jar v.vvlogic.com 9001 data2
+`java -jar serPrint.jar v.vvlogic.com 9001 data2`
 
 回显:
 broker = [tcp://v.vvlogic.com:9001], username = [null], password = [null], topic = [data2].
@@ -34,7 +34,7 @@ broker = [tcp://v.vvlogic.com:9001], username = [null], password = [null], topic
 ### 5.5个参数, 全参数
 使用全参数连接mqtt服务器(服务器为 v.vvlogic.com, 端口9001, 用户名xx, 密码=pass, 数据topic=sertdatatopic)
 
-java -jar serPrint.jar f.vvlogic.com 9001 xx pass sertdatatopic
+`java -jar serPrint.jar f.vvlogic.com 9001 xx pass sertdatatopic`
 
 回显:
 broker = [tcp://f.vvlogic.com:9001], username = [xx], password = [pass], topic = [sertdatatopic].
