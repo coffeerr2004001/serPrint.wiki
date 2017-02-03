@@ -11,6 +11,7 @@ serPrint 与mqtt服务器连接, 从而显示来自serT终端透传的数据.
 `java -jar serPrint.jar`
 
 回显:
+
 `broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], topic = [sertcom_123].`
 
 ### 1个参数,指定 datatopic
@@ -18,7 +19,8 @@ serPrint 与mqtt服务器连接, 从而显示来自serT终端透传的数据.
 `java -jar serPrint.jar data2`
 
 回显:
-broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], topic = [data2].
+
+`broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], topic = [data2].`
 
 ### 2个参数(暂不支持)
 
@@ -27,7 +29,8 @@ broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], top
 `java -jar serPrint.jar v.vvlogic.com 9001 data2`
 
 回显:
-broker = [tcp://v.vvlogic.com:9001], username = [null], password = [null], topic = [data2].
+
+`broker = [tcp://v.vvlogic.com:9001], username = [null], password = [null], topic = [data2].`
 
 ### 4个参数(暂不支持)
 
@@ -37,4 +40,5 @@ broker = [tcp://v.vvlogic.com:9001], username = [null], password = [null], topic
 `java -jar serPrint.jar f.vvlogic.com 9001 xx pass sertdatatopic`
 
 回显:
-broker = [tcp://f.vvlogic.com:9001], username = [xx], password = [pass], topic = [sertdatatopic].
+
+`broker = [tcp://f.vvlogic.com:9001], username = [xx], password = [pass], topic = [sertdatatopic].`
