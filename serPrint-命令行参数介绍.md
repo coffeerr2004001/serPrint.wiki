@@ -11,7 +11,7 @@ serPrint 与mqtt服务器连接, 从而显示来自serT终端透传的数据.
 `java -jar serPrint.jar`
 
 回显:
-broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], topic = [sertcom_123].
+`broker = [tcp://iot.eclipse.org:1883], username = [null], password = [null], topic = [sertcom_123].`
 
 ### 1个参数,指定 datatopic
 
